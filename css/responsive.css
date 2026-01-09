@@ -1,0 +1,153 @@
+/* --- ESTILOS PARA DISPOSITIVOS MÓVEIS (Até 768px) --- */
+@media (max-width: 768px) {
+
+    /* 1. Ajuste da Barra de Navegação */
+    .navbar {
+        height: auto;
+        padding: 10px 0;
+        position: static;
+        /* Remove o fixed para não cobrir conteúdo no mobile */
+    }
+
+    .logo {
+        flex: 100%;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .logo img {
+        width: 120px;
+        height: auto;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+        margin-top: 15px;
+    }
+
+    .menu {
+        flex: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        margin: 5px;
+        padding: 5px;
+    }
+
+    #botao {
+        display: block;
+        margin: 15px auto;
+        width: fit-content;
+    }
+
+    /* 2. Ajuste do Header / Headline */
+    .header {
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    .headline {
+        flex: 100%;
+        margin-left: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .headline img {
+        width: 100%;
+        /* Logo da academia no mobile */
+        height: auto;
+        padding-top: 20px;
+        margin-left: 0;
+    }
+
+    #letras-espacadas {
+        letter-spacing: 5px !important;
+        /* Reduz o espaçamento exagerado */
+        font-size: 16px;
+    }
+
+    .headline h2[style*="font-size: 50px"] {
+        font-size: 32px !important;
+        /* Força a redução do título principal */
+    }
+
+    .headline p {
+        font-size: 16px;
+        margin: 0 auto;
+    }
+
+    .img-headline {
+        flex: 100%;
+        margin-left: 0;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .img-headline img {
+        width: 80%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    /* 3. Seção de Modalidades (Cards) */
+    section {
+        margin-top: 40px;
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 36px;
+    }
+
+    .card {
+        width: 100%;
+        /* Cards ocupam a largura total */
+        margin: 15px 0;
+    }
+
+    .card:hover {
+        padding: 30px;
+        /* Reduz o padding do hover no mobile para não quebrar */
+    }
+
+    /* 4. Rodapé Responsivo */
+    .rodape-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .logo-footer {
+        width: 200px;
+    }
+
+    .rodape-coluna {
+        width: 100%;
+    }
+
+    /* 5. Ícone do WhatsApp */
+    .whats img {
+        width: 120px !important;
+        /* Reduz o botão flutuante */
+    }
+
+    .container-precos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-preco {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .destaque-preco {
+        transform: scale(1);
+        margin: 20px 0;
+    }
+}

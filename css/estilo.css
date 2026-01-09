@@ -1,0 +1,490 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #121212;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 500;
+}
+
+
+.navbar {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-flow: row wrap;
+    height: 130px;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid #CCFF00;
+    position: fixed;
+    width: 100%;
+    background-image: linear-gradient(180deg, #180F4A, #090422, black);
+}
+
+
+.logo {
+    flex: 20%;
+    display: flex;
+    flex-direction: row;
+    margin-left: 5%;
+    text-align: left;
+    /* border: 1px solid red; */
+}
+
+.logo img {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    width: 200px;
+    height: 100px;
+    /* border: 1px solid red; */
+}
+
+.logo h1 {
+    color: #F5F5F5;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+    font-family: "Audiowide", sans-serif;
+}
+
+.logo h1:hover {
+    color: #CCFF00;
+    font-size: 34px;
+    cursor: pointer;
+}
+
+
+.menu {
+    flex: 70%;
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #CCFF00;
+    font-size: 22px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.menu a:hover {
+    color: #F5F5F5;
+    border-top: 4px solid #FF5722;
+    border-bottom: 4px solid #FF5722;
+    font-size: 24px;
+}
+
+#botao {
+    background: #FF5722;
+    color: black;
+    border-radius: 10px;
+    padding: 10px 25px;
+    margin-right: 5%;
+    margin-left: 10%;
+}
+
+#botao:hover {
+    border: none;
+    background: #CCFF00;
+    color: #180F4A;
+    padding: 20px 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    height: auto;
+}
+
+.headline {
+    /* border: 1px solid red; */
+    flex: 40%;
+    margin-left: 10%;
+    color: #F5F5F5;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-headline {
+    margin-top: 100px;
+    margin-left: 10%;
+    flex: 40%;
+    text-align: center;
+    padding-top: 100px;
+    padding-left: 100px;
+    /* border: 1px solid red; */
+}
+
+.img-headline img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 700px;
+    margin-top: 80px;
+    /* border: 1px solid red; */
+}
+
+.headline img {
+    width: 500px;
+    height: 500px;
+    text-align: center;
+    padding-top: 170px;
+    margin-left: 80px;
+    margin-bottom: 18px;
+    /* border: 1px solid red; */
+
+}
+
+.headline h2 {
+    font-weight: 900;
+    font-size: 22px;
+    color: #CCFF00;
+    padding: 0;
+    margin: 0;
+}
+
+.destaque {
+    color: #CCFF00;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.destaque:hover {
+    color: #FF5722;
+    font-size: 20px;
+}
+
+.headline p {
+    max-width: 700px;
+    font-size: 18px;
+}
+
+.botao-click {
+    display: inline-block;
+    background: #CCFF00;
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.botao-click:hover {
+    background: #FF5722;
+    padding: 20px 30px;
+}
+
+#letras-espacadas {
+    margin-bottom: 8px;
+    margin-left: 5px;
+}
+
+section {
+    display: inline-block;
+    margin-top: 100px;
+    /* border: 1px solid red; */
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 5%;
+    text-align: center;
+}
+
+section h2 {
+    width: 100%;
+    font-size: 60px;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    color: #CCFF00;
+}
+
+.planos {
+    display: inline-block;
+    margin-top: 5%;
+}
+
+.card {
+    display: inline-block;
+    width: 30%;
+    height: auto;
+    padding: 20px;
+    margin: 1%;
+    border: 4px solid #FF5722;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+.card img {
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    background: #CCFF00;
+    padding: 60px;
+    color: black;
+    border: none;
+}
+
+.card:hover h3 {
+    color: black;
+}
+
+.card:hover img {
+    display: none;
+}
+
+.card-text h3 {
+    margin-top: 5px;
+    font-size: 30px;
+    color: #CCFF00;
+}
+
+.card-text p {
+    font-size: 22px;
+}
+
+footer {
+    margin-top: 100px;
+    height: auto;
+    background-image: linear-gradient(180deg, #180F4A, #090422, black);
+    text-align: center;
+    border-top: 5px solid #CCFF00;
+    color: white;
+}
+
+.logo-rodape {
+    padding: 50px;
+}
+
+.academia {
+    /* border: 1px solid red; */
+    display: inline;
+    font-family: "Audiowide", sans-serif;
+    color: white;
+    font-size: 34px;
+}
+
+.academia:hover {
+    color: #CCFF00;
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.rodape-gym {
+    background-color: #0a0a0a;
+    color: white;
+    padding: 60px 20px 20px;
+    border-top: 5px solid #CCFF00;
+}
+
+.rodape-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+
+.rodape-coluna {
+    flex: 1;
+}
+
+.logo-footer {
+    width: 250px;
+    display: inline;
+}
+
+.rodape-coluna p {
+    margin-top: 0;
+}
+
+.rodape-coluna h3 {
+    color: #CCFF00;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    /* display: inline; */
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rodape-coluna ul li {
+    margin-bottom: 10px;
+}
+
+.rodape-coluna ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-coluna ul li a:hover {
+    color: #FF5722;
+    padding-left: 5px;
+}
+
+.redes-sociais img {
+    width: 30px;
+    margin-right: 15px;
+}
+
+.rodape-inferior {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.whats {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    height: 80px;
+}
+
+
+#planos-precos {
+    padding: 80px 0;
+    background-color: #121212;
+    text-align: center;
+    /* border: 1px solid red; */
+    display: block;
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+}
+
+#escolha-plano {
+    width: 100%;
+    font-size: 60px;
+    margin: 0;
+    margin-bottom: 120px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    color: #CCFF00;
+}
+
+.container-precos {
+    /* border: 1px solid yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 120px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-preco {
+    background: #1a1a1a;
+    border: 2px solid #FF5722;
+    border-radius: 15px;
+    padding: 40px 30px;
+    width: 600px;
+    transition: 0.3s;
+    position: relative;
+    color: white;
+}
+
+.card-preco:hover {
+    border-color: #FF5722;
+    transform: translateY(-10px);
+}
+
+
+.card-preco h3 {
+    font-family: "Audiowide", sans-serif;
+    color: #CCFF00;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.valor {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.valor span {
+    font-size: 18px;
+    color: #888;
+}
+
+.card-preco ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.card-preco ul li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.card-preco ul li::before {
+    content: "✓";
+    color: #CCFF00;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.botao-preco {
+    display: block;
+    background: #CCFF00;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.botao-preco:hover {
+    background: #FF5722;
+    padding: 18px;
+}
+
+.destaque-preco {
+    border: 3px solid #CCFF00;
+    transform: scale(1.10) translateY(-30px);
+    background: #090422;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.destaque-preco:hover {
+    border-color: #CCFF00;
+    transform: scale(1.15) translateY(-40px);
+}
+
+.selo {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #FF5722;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
